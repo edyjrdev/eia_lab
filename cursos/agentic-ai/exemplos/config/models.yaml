@@ -1,0 +1,18 @@
+fast:
+  provider: gemini
+  model: gemini-4-carbon
+  reasoning_effort: low
+  input_usd_million: 0.10
+  output_usd_million: 0.50
+balanced:
+  provider: gemini
+  model: gemini-4-neon
+  reasoning_effort: medium
+  input_usd_million: 2.00
+  output_usd_million: 10.00
+reasoning:
+  provider: gemini
+  model: gemini-4-hydrogen
+  reasoning_effort: high
+  input_usd_million: 10.00
+  output_usd_million: 50.00
